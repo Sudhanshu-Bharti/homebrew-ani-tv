@@ -1,22 +1,23 @@
 {
-    "version": "0.1.1",
+    "version": "0.2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.1.1/ani-tv_0.1.1_windows_x64.zip",
+            "url": "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.2.0/ani-tv_0.2.0_windows_x64.zip",
             "bin": [
                 "ani-tv.exe"
             ],
-            "hash": "6cee353352d0cee643b084fb7e62c290c3d282f8de650681801eb54cd1da6af0"
+            "hash": "e7264b29c1d00784b6ee6dce29a7e0eef65f6eb6f192ffd4818e650851b60eff"
         },
         "arm64": {
-            "url": "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.1.1/ani-tv_0.1.1_windows_arm64.zip",
+            "url": "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.2.0/ani-tv_0.2.0_windows_arm64.zip",
             "bin": [
                 "ani-tv.exe"
             ],
-            "hash": "53000ad8682814784bd8bf3371c045b3582b426880e6e445c473a37a4a962758"
+            "hash": "9661ed8af72c3affdb2aae1542dd7634f8e358e51153c79b40c9ee44c4be26ef"
         }
     },
     "homepage": "https://github.com/Sudhanshu-Bharti/ani-tv",
+    "license": "MIT",
     "description": "Terminal anime streaming app with cover art, built on ani-cli and mpv",
     "depends": [
         "git",
