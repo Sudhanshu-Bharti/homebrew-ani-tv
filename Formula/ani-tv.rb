@@ -5,7 +5,7 @@
 class AniTv < Formula
   desc "Terminal anime streaming app with cover art, built on ani-cli and mpv"
   homepage "https://github.com/Sudhanshu-Bharti/ani-tv"
-  version "0.5.3"
+  version "0.6.0"
   license "MIT"
 
   depends_on "ani-cli"
@@ -13,16 +13,16 @@ class AniTv < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.5.3/ani-tv_0.5.3_macos_intel.tar.gz"
-      sha256 "9d59718f85d2023e49919bf87b7e97bd28d021dbcfaae1735c9b73d79124e263"
+      url "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.6.0/ani-tv_0.6.0_macos_intel.tar.gz"
+      sha256 "1145da77fb2e8d543f2ee0ec6d3f1cf12febf1fc67f6c0abdfb448c4b13c48cf"
 
       define_method(:install) do
         bin.install "ani-tv"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.5.3/ani-tv_0.5.3_macos_apple-silicon.tar.gz"
-      sha256 "d8c164b483fece81e83776913efbfc6af133522a275dbc43c2b3db519ba85ec5"
+      url "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.6.0/ani-tv_0.6.0_macos_apple-silicon.tar.gz"
+      sha256 "99dd27448e14d76adb84bb618e0e8f9e797389f04784155e2a2bf3ba40a7dc69"
 
       define_method(:install) do
         bin.install "ani-tv"
@@ -32,19 +32,26 @@ class AniTv < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.5.3/ani-tv_0.5.3_linux_x86_64.tar.gz"
-      sha256 "43482b4015023f6e489d677632b7e162d18b79a5fb591761a1245dd359cc7308"
+      url "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.6.0/ani-tv_0.6.0_linux_x86_64.tar.gz"
+      sha256 "fcc1206e9622f73af127a4eca6969e41a57e55a3c853f2f9e7ea57e68e498549"
       define_method(:install) do
         bin.install "ani-tv"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.5.3/ani-tv_0.5.3_linux_arm64.tar.gz"
-      sha256 "b002c36ae7402043a825c188a554e4e9197e2aaf6a9ac8639f603906b25e6fdb"
+      url "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.6.0/ani-tv_0.6.0_linux_arm64.tar.gz"
+      sha256 "0d1930def8fed8f1c3dd7efa36916d921bbccfde647ee7ba76127f7176f1352e"
       define_method(:install) do
         bin.install "ani-tv"
       end
     end
+  end
+
+  def caveats
+    <<~EOS
+      Watch parties (press P) need Syncplay. On macOS: brew install --cask syncplay
+      On Linux, install syncplay with your package manager.
+    EOS
   end
 
   test do
