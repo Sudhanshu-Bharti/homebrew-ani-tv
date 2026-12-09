@@ -1,19 +1,19 @@
 {
-    "version": "0.5.3",
+    "version": "0.6.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.5.3/ani-tv_0.5.3_windows_x64.zip",
+            "url": "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.6.0/ani-tv_0.6.0_windows_x64.zip",
             "bin": [
                 "ani-tv.exe"
             ],
-            "hash": "898e1f1153ba2637347af5756f36a1716dda9b4e0d6c1aa85bc346a4d5726b2d"
+            "hash": "b14b2303df8e77c3bd9fc6daff92e7124dae51aa2ce3323b780d1cff65ada42c"
         },
         "arm64": {
-            "url": "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.5.3/ani-tv_0.5.3_windows_arm64.zip",
+            "url": "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.6.0/ani-tv_0.6.0_windows_arm64.zip",
             "bin": [
                 "ani-tv.exe"
             ],
-            "hash": "42312a3bd4ef6188cf7270306fd588913f6e41f120951cbc9b9b1858a474417f"
+            "hash": "b6c74ca7a1329498a1512fd0799362bea536df2bb0da3207ffe4e5fdd61b8266"
         }
     },
     "homepage": "https://github.com/Sudhanshu-Bharti/ani-tv",
@@ -25,6 +25,7 @@
     "depends": [
         "git",
         "extras/ani-cli",
-        "extras/mpv"
+        "extras/mpv",
+        "extras/syncplay"
     ]
 }
