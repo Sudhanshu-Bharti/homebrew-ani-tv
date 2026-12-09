@@ -1,19 +1,19 @@
 {
-    "version": "0.7.3",
+    "version": "0.8.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.7.3/ani-tv_0.7.3_windows_x64.zip",
+            "url": "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.8.0/ani-tv_0.8.0_windows_x64.zip",
             "bin": [
                 "ani-tv.exe"
             ],
-            "hash": "9aac7d2550767e9266ac71964aef006b71a4492d8f72cac40b79a925885dafdf"
+            "hash": "bdaa9fdd9fdcc3d0a9f05b20555eacc5d22fa1b8fba169fa53c83698078fca15"
         },
         "arm64": {
-            "url": "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.7.3/ani-tv_0.7.3_windows_arm64.zip",
+            "url": "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.8.0/ani-tv_0.8.0_windows_arm64.zip",
             "bin": [
                 "ani-tv.exe"
             ],
-            "hash": "347107bb9b99fd324d4d458658bd0b68024e53802616cda6aa8e53c1d0c06c34"
+            "hash": "9d6cf9dfdac9882403c4c461679a7cd034c2409c4f17711ca5c35413950d0259"
         }
     },
     "homepage": "https://github.com/Sudhanshu-Bharti/ani-tv",
