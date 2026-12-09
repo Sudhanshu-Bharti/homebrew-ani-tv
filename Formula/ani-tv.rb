@@ -5,7 +5,7 @@
 class AniTv < Formula
   desc "Terminal anime streaming app with cover art, built on ani-cli and mpv"
   homepage "https://github.com/Sudhanshu-Bharti/ani-tv"
-  version "0.7.0"
+  version "0.7.1"
   license "MIT"
 
   depends_on "ani-cli"
@@ -13,16 +13,16 @@ class AniTv < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.7.0/ani-tv_0.7.0_macos_intel.tar.gz"
-      sha256 "9f16181ddf15c0dd29441268f7ab52f73fc2fdae14648a146683bb7ae34f436c"
+      url "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.7.1/ani-tv_0.7.1_macos_intel.tar.gz"
+      sha256 "4db9f84753bb87ea5834feb1dc9b4752401018c4a6310029d2e40cfc17ab1765"
 
       define_method(:install) do
         bin.install "ani-tv"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.7.0/ani-tv_0.7.0_macos_apple-silicon.tar.gz"
-      sha256 "64aa494cb5272e8e25bcfb40058b3b6b659da304ede85ab1c7f6a17d4f285828"
+      url "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.7.1/ani-tv_0.7.1_macos_apple-silicon.tar.gz"
+      sha256 "46d23020b5fd8a50d1e2327a792aa439eb212c7c5b19791dd1e8440a2717b84f"
 
       define_method(:install) do
         bin.install "ani-tv"
@@ -32,15 +32,15 @@ class AniTv < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.7.0/ani-tv_0.7.0_linux_x86_64.tar.gz"
-      sha256 "7a92d716b9794c3c91d390236d99f6957080a26898c6cdb33017b7600bc05b79"
+      url "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.7.1/ani-tv_0.7.1_linux_x86_64.tar.gz"
+      sha256 "d01a599cc3bb06c1d2413ca08eeadffe4eac9284a90e8b957d82d50a06199bc8"
       define_method(:install) do
         bin.install "ani-tv"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.7.0/ani-tv_0.7.0_linux_arm64.tar.gz"
-      sha256 "815ee3613c762df1ce5e86e81bf287add0e1c02a9976b53ad19c70ca3f19b0f6"
+      url "https://github.com/Sudhanshu-Bharti/ani-tv/releases/download/v0.7.1/ani-tv_0.7.1_linux_arm64.tar.gz"
+      sha256 "7dbe64c9eee6c7f2d5d74ce64d4ce3cbff7c3ac05d413213af6499a435baea52"
       define_method(:install) do
         bin.install "ani-tv"
       end
